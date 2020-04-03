@@ -20,7 +20,7 @@
     * default: "backup/"
     * Path to folder where backup files will be saved. Can be both absolute and relative to game folder. Deafultly is set to relative path to game folder (.minecraft/backup/)
 
-* ## fileBlacklist __Not implemented yet! This feature will be available in next release!__
+* ## fileBlacklist **WARNING! This feature will be implemented in next realeas**
    * default: []
    * Here you can exclude files form being backuped. 
 
@@ -29,3 +29,12 @@
    * Useful on singleplayer when you play on multiple worlds and want to have separate backups for each world.
      If set to true, inside backup [path](#path) additional folders will be created for each world.
 
+* ## backupsToKeep
+   * default: 10
+   * Numbers of backups to keep. If more than is found, than excess will be deleted from oldest.
+   * When set to 0, than no backups will be deleted based on their number.
+
+* ## maxAge
+   * default: 0
+   * Maximum age in seconds of single backup that will be kept. Any older backup will be deleted.
+   * When set to 0, than no backups will be deleted based on their number.
