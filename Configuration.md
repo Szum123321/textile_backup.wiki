@@ -37,4 +37,19 @@
 * ## maxAge
    * default: 0
    * Maximum age in seconds of single backup that will be kept. Any older backup will be deleted.
-   * When set to 0, than no backups will be deleted based on their number.
+   * When set to 0, than no backups will be deleted based on their age.
+
+* ## maxSize
+   * default: 0
+   * Maximum size of backup folder in kilobytes. In case when folder becomes to big, than oldest files will be deleted.
+   * When set to 0, than no backups will be deleted based on their size.
+
+* ## compression
+   * default: 1, range 0 - 9
+   * Zip compression level. Higher values yields smaller files, but compression will take longer.
+
+* ## log
+   * default: true
+   * Print info to game out
+
+
