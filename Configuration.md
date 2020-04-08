@@ -1,4 +1,4 @@
-# Textile Backup is highly configurable. Here you can find description of its config file.
+# Textile Backup is highly configurable. Here you can find description of its config file which can be found inside config folder and is called ```textile_backup.json5``` and can be edited using normal notepad.
 
 ***
 
