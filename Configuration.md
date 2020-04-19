@@ -52,6 +52,7 @@
 
 * ## compression
    * default: 1, range 0 - 9
+   * Only affects ZIP
    * Zip compression level. Higher values yields smaller files, but compression will take longer.
 
 * ## format
