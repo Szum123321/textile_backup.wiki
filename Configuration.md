@@ -20,9 +20,15 @@
     * default: "backup/"
     * Path to folder where backup files will be saved. Can be both absolute and relative to game folder. Deafultly is set to relative path to game folder (.minecraft/backup/)
 
-* ## fileBlacklist **WARNING! This feature will be implemented in next realeas**
+* ## fileBlacklist
    * default: []
    * Here you can exclude files form being backuped. 
+   * this is a relative path to the file, so let's say you want to exclude icon file, then you put "icon.png" into square bracets like this: 
+```json
+     "fileBlacklist": [
+         "icon.png"
+     ],
+```
 
 * ## perWorldBackup
    * default: false
