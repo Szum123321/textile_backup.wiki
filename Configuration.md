@@ -4,7 +4,7 @@
 
 > __Please, keep in mind, that not all features are available in every mod version!__
 
-* ## BackupInterval
+* ## backupInterval
     * default: 3600
     * Here you can set the time in seconds between each automatic backup
 
