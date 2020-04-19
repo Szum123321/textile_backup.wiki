@@ -62,7 +62,7 @@
    |--------------------|------|---------|----------|---------|
    | Speed              | HIGH | HIGH    | MEDIUM   | LOW     |
    | Compression Ration | LOW  | LOW     | MEDIUM   | HIGH    |
-   | Format             | .zip | .tar.gz | .tar.bz2 | .tar.xz |
+   | Extension          | .zip | .tar.gz | .tar.bz2 | .tar.xz |
    | Multi-threaded?    | YES  | YES     | YES      | NO      |
 
 * ## log
