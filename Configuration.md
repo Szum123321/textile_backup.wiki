@@ -48,6 +48,16 @@
    * default: 1, range 0 - 9
    * Zip compression level. Higher values yields smaller files, but compression will take longer.
 
+* ## format
+   * Here you can select how files would be compressed.
+
+   | Available options  | ZIP  | GZIP    | BZIP2    | LZMA    |
+   |--------------------|------|---------|----------|---------|
+   | Speed              | HIGH | HIGH    | MEDIUM   | LOW     |
+   | Compression Ration | LOW  | LOW     | MEDIUM   | HIGH    |
+   | Format             | .zip | .tar.gz | .tar.bz2 | .tar.xz |
+   | Multi-threaded?    | YES  | YES     | YES      | NO      |
+
 * ## log
    * default: true
    * Print info to game out
