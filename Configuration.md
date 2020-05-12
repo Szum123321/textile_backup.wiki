@@ -12,7 +12,7 @@
     * default: false
     * This setting allows you to specify whether backups should be done while there are no player on server. 
 
-* ## shutdownBackup: (default: true)
+* ## shutdownBackup
     * default: true
     * This setting allows you to specify whether backup should be be made when server shuts down.
 
