@@ -57,6 +57,7 @@
 
 * ## format
    * Here you can select how files would be compressed.
+   * Windows file explorer is, by default, only able to open zips, so to use any other compressor, you will need some other software such as winrar.
 
    | Available options  | ZIP  | GZIP    | BZIP2    | LZMA    |
    |--------------------|------|---------|----------|---------|
@@ -64,6 +65,8 @@
    | Compression Ration | LOW  | LOW     | MEDIUM   | HIGH    |
    | Extension          | .zip | .tar.gz | .tar.bz2 | .tar.xz |
    | Multi-threaded?    | YES  | YES     | YES      | NO      |
+
+   * Some people reported that ZIP creates empty files when compressing massive worlds. If you encounter such problem, for now, try using different compressor such as bzip or gzip.
 
 * ## log
    * default: true
