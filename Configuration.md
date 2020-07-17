@@ -7,6 +7,7 @@
 * ## backupInterval
     * default: 3600
     * Here you can set the time in seconds between each automatic backup
+    * When set to 0, backups will not be made automatically. (Available since 1.3.0)
 
 * ## doBackupsOnEmptyServer
     * default: false
