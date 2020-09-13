@@ -11,11 +11,11 @@
 
 * ## doBackupsOnEmptyServer
     * default: false
-    * This setting allows you to specify whether backups should be done while there are no player on server. 
+    * This setting allows you to specify whether backups should be done while there are no players on server. 
 
 * ## shutdownBackup
     * default: true
-    * This setting allows you to specify whether backup should be be made when server shuts down.
+    * This setting allows you to specify whether backup should be made when server shuts down.
 
 * ## path
     * default: "backup/"
