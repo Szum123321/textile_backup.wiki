@@ -25,7 +25,7 @@
 * ## fileBlacklist
    * default: []
    * Here you can exclude files form being backuped. 
-   * this is a relative path to the file, so let's say you want to exclude icon file, then you put "icon.png" into square bracets like this: 
+   * this is a relative path to the file, so let's say you want to exclude icon file, then you put "icon.png" into square brackets like this: 
 ```json
      "fileBlacklist": [
          "icon.png"
@@ -40,17 +40,17 @@
 * ## backupsToKeep
    * default: 10
    * Numbers of backups to keep. If more than is found, than excess will be deleted from oldest.
-   * When set to 0, than no backups will be deleted based on their number.
+   * When set to 0, then no backups will be deleted based on their number.
 
 * ## maxAge
    * default: 0
    * Maximum age in seconds of single backup that will be kept. Any older backup will be deleted.
-   * When set to 0, than no backups will be deleted based on their age.
+   * When set to 0, then no backups will be deleted based on their age.
 
 * ## maxSize
    * default: 0
-   * Maximum size of backup folder in kilobytes. In case when folder becomes to big, than oldest files will be deleted.
-   * When set to 0, than no backups will be deleted based on their size.
+   * Maximum size of backup folder in kilobytes. In case when folder becomes too big, files will be deleted starting form the oldest ones.
+   * When set to 0, then no backups will be deleted based on their size.
 
 * ## compression
    * default: 1, range 0 - 9
@@ -64,7 +64,7 @@
    | Available options  | ZIP  | GZIP    | BZIP2    | LZMA    |
    |--------------------|------|---------|----------|---------|
    | Speed              | HIGH | HIGH    | MEDIUM   | LOW     |
-   | Compression Ration | LOW  | LOW     | MEDIUM   | HIGH    |
+   | Compression Ratio  | LOW  | LOW     | MEDIUM   | HIGH    |
    | Extension          | .zip | .tar.gz | .tar.bz2 | .tar.xz |
    | Multi-threaded?    | YES  | YES     | YES      | NO      |
 
