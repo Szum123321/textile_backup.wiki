@@ -19,7 +19,8 @@
 
 * ## path
     * default: "backup/"
-    * Path to folder where backup files will be saved. Can be both absolute and relative to game folder. Deafultly is set to relative path to game folder (.minecraft/backup/)
+    * Path to folder where backup files will be saved. Can be both absolute and relative to game folder. Defaults to relative path to game folder (.minecraft/backup/)
+    * On Windows, if you want to specify another drive, the drive letter should be followed by a colon and two backward slashes
 
 * ## fileBlacklist
    * default: []
