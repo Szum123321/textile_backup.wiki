@@ -9,3 +9,5 @@ Welcome to Textile Backup mod wiki.
 
 ### [Usage](./Usage)
 
+### [ZIP crashes](./ZIP-Problems)
+
