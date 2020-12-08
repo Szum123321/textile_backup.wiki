@@ -68,7 +68,7 @@
    | Extension          | .zip | .tar.gz | .tar.bz2 | .tar.xz |
    | Multi-threaded?    | YES* | YES     | YES      | NO      |
 
-   * There are still some problems with zip multithreading [See](https://github.com/Szum123321/textile_backup/wiki/ZIP-Problems).
+   \* There are still some problems with zip multithreading [See](https://github.com/Szum123321/textile_backup/wiki/ZIP-Problems).
 
 * ## log
    * default: true
