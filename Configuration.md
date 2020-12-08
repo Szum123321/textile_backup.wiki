@@ -66,9 +66,9 @@
    | Speed              | HIGH | HIGH    | MEDIUM   | LOW     |
    | Compression Ratio  | LOW  | LOW     | MEDIUM   | HIGH    |
    | Extension          | .zip | .tar.gz | .tar.bz2 | .tar.xz |
-   | Multi-threaded?    | YES  | YES     | YES      | NO      |
+   | Multi-threaded?    | YES* | YES     | YES      | NO      |
 
-   * Some people reported that ZIP creates empty files when compressing massive worlds. If you encounter such problem, for now, try using different compressor such as bzip or gzip.
+   * There are still some problems with zip multithreading [See](https://github.com/Szum123321/textile_backup/wiki/ZIP-Problems).
 
 * ## log
    * default: true
