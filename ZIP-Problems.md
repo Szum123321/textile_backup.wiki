@@ -14,4 +14,4 @@ Happily there are some actions you can take to counteract this issue such as:
  - Set `compressionCoreCountLimit` to one. This will force the mod to use a more standard zip compressor.
  - Changing java's temporary directory using `-Djava.io.tmpdir=[some available directory]`
 
-In case you still have some questions left please, do not hesitate to ask either on discord or through github issue.
+In case you still have some questions left please, do not hesitate to ask either on discord or through GitHub issue.
