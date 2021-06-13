@@ -9,6 +9,8 @@ This causes java to fail to create the temporary file, thus rising an exception 
 
 ~~To prevent the whole game from crashing, the mod checks if it's possible to create such a file, and if it's not, then a more classic implementation of the zip is going to be used, which means that the compression will take place on only one thread.~~
 
+Edit: I'm still working on a fix. The method above doesn't actually work.
+
 Luckily there are some actions you can take to counteract this issue such as:
  - Use different available compression scheme, such as GZIP which provides similar performance as zip and also utilizes multiple threads
  - Set `compressionCoreCountLimit` to one. This will force the mod to use a more standard zip compressor.
