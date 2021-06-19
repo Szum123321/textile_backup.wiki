@@ -61,12 +61,12 @@
    * Here you can select how files would be compressed.
    * Windows file explorer is, by default, only able to open zips, so to use any other compressor, you will need some other software such as winrar.
 
-   | Available options  | ZIP  | GZIP    | BZIP2    | LZMA    |
-   |--------------------|------|---------|----------|---------|
-   | Speed              | HIGH | HIGH    | MEDIUM   | LOW     |
-   | Compression Ratio  | LOW  | LOW     | MEDIUM   | HIGH    |
-   | Extension          | .zip | .tar.gz | .tar.bz2 | .tar.xz |
-   | Multi-threaded?    | YES* | YES     | YES      | NO      |
+   | Available options  | ZIP  | GZIP    | BZIP2    | LZMA    | TAR |
+   |--------------------|------|---------|----------|---------|- |
+   | Speed              | HIGH | HIGH    | MEDIUM   | LOW     | Very High |
+   | Compression Ratio  | LOW  | LOW     | MEDIUM   | HIGH    | 0 |
+   | Extension          | .zip | .tar.gz | .tar.bz2 | .tar.xz | .tar |
+   | Multi-threaded?    | YES* | YES     | YES      | NO      | NO |
 
    \* There are still some problems with zip multithreading [See](https://github.com/Szum123321/textile_backup/wiki/ZIP-Problems).
 
