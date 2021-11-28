@@ -2,8 +2,9 @@
 
 To install Textile Backup in Minecraft game(both server and client) you will need:
  * [Fabric Loader](https://fabricmc.net/use/)
- * [Fabric Api](https://www.curseforge.com/minecraft/mc-mods/fabric-api) for correct minecraft verion
- * and [Textile Backup][tb] jar itself.
+ * [Fabric Api](https://www.curseforge.com/minecraft/mc-mods/fabric-api) for correct minecraft version
+ * [Cloth Config](https://www.curseforge.com/minecraft/mc-mods/cloth-config) for TxB after 2.1.0
+ * [Textile Backup][tb] jar itself.
  
 Now follow the installation procedure described described on [Fabric's](https://fabricmc.net/wiki/install) installation page.
 Next, copy Fabric Api and Textile Backup jar files into mod folder of Minecraft.
