@@ -1,1 +1,1 @@
-Copyright (C) 2020  Szum123321
+Copyright (C) 2022  Szum123321
