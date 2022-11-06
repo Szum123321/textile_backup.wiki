@@ -9,4 +9,4 @@ Next, copy Fabric API, Cloth Config and Textile Backup jar files into mod folder
 
 In case of single player this would be .minecraft/mods or server [server folder]/mods.
 
-On the client game you may albo want to include [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu) to provide in-game configuration
+On the client game you may also want to include [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu) to provide in-game configuration
